@@ -1,0 +1,14 @@
+body {
+  font-family: 'Times New Roman', Times, serif, sans-serif;
+  background: linear-gradient(to bottom, rgb(50, 204, 68), #2c238f);
+  color: rgb(245, 241, 246);
+  height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  p {
+    font-size: 1.2rem;
+    margin: 2px 0;
+    line-height: 1;
+}
+}
